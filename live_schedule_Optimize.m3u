@@ -1,331 +1,71 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="382836" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png",29/11 11:30 PM | Arsenal vs Manchester City (HK┃ NOW SPORTS EPL 4K)
+#EXTINF:-1 tvg-id="1174218" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=382836&extension=ts&play_token=q57eMHwx94
-#EXTINF:-1 tvg-id="382836" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png",29/11 11:30 PM | Arsenal vs Manchester City (HK┃ NOW SPORTS EPL 4K)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/382836_
-#EXTINF:-1 tvg-id="1312036" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS PREMIER LEAGUE HEVC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=VmLfCA0Hrx
-#EXTINF:-1 tvg-id="1312048" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS PREMIER LEAGUE HEVC HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312048&extension=ts&play_token=xX63qOUWf5
-#EXTINF:-1 tvg-id="394557" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS PREMIER LEAGUE FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=394557&extension=ts&play_token=aLqLZ2NEPB
-#EXTINF:-1 tvg-id="1312177" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS PREMIER LEAGUE HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312177&extension=ts&play_token=pGlXPcFxU7
-#EXTINF:-1 tvg-id="1312036" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS PREMIER LEAGUE HEVC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1312036_
-#EXTINF:-1 tvg-id="1312048" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS PREMIER LEAGUE HEVC HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1312048_
-#EXTINF:-1 tvg-id="394557" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS PREMIER LEAGUE FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/394557_
-#EXTINF:-1 tvg-id="1312177" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS PREMIER LEAGUE HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1312177_
-#EXTINF:-1 tvg-id="1312002" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a08241e5309d79ac.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS PREMIER LEAUGE 50FPS)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312002&extension=ts&play_token=sHHQYAu6gv
-#EXTINF:-1 tvg-id="1312002" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a08241e5309d79ac.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS PREMIER LEAUGE 50FPS)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1312002_
-#EXTINF:-1 tvg-id="394553" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS MAIN EVENT FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=394553&extension=ts&play_token=CMyugYARp2
-#EXTINF:-1 tvg-id="1312176" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS MAIN EVENT HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312176&extension=ts&play_token=K37HTVySuz
-#EXTINF:-1 tvg-id="394553" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS MAIN EVENT FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/394553_
-#EXTINF:-1 tvg-id="1312176" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS MAIN EVENT HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1312176_
-#EXTINF:-1 tvg-id="1312008" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6c5cf7e3feb24582.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS MAIN EVENTS 4K)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312008&extension=ts&play_token=FRuFoXg28k
-#EXTINF:-1 tvg-id="1312033" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS MAIN EVENTS HEVC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312033&extension=ts&play_token=whTRzcUt8t
-#EXTINF:-1 tvg-id="1312049" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS MAIN EVENTS HEVC HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312049&extension=ts&play_token=EYoULuxQul
-#EXTINF:-1 tvg-id="1312008" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6c5cf7e3feb24582.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS MAIN EVENTS 4K)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1312008_
-#EXTINF:-1 tvg-id="1312033" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS MAIN EVENTS HEVC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1312033_
-#EXTINF:-1 tvg-id="1312049" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ SKY SPORTS MAIN EVENTS HEVC HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1312049_
-#EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ HUB PREMIER 1 FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1314077&extension=ts&play_token=IyA2eRTZjv
-#EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",29/11 11:30 PM | Arsenal vs Manchester City (UK┃ HUB PREMIER 1 FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1314077_
-#EXTINF:-1 tvg-id="1174218" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 01:45 AM | Como vs Juventus (UK┃ TNT SPORTS 1 RAW 50FPS)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174218&extension=ts&play_token=nkxkfwgyEd
-#EXTINF:-1 tvg-id="1174214" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 01:45 AM | Como vs Juventus (UK┃ TNT SPORTS 1 RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174214&extension=ts&play_token=RVIMSJcMPv
-#EXTINF:-1 tvg-id="1311894" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 01:45 AM | Como vs Juventus (UK┃ TNT SPORTS 1 HEVC RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311894&extension=ts&play_token=VKNSmr9WrC
-#EXTINF:-1 tvg-id="1174231" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 01:45 AM | Como vs Juventus (UK┃ TNT SPORTS 1 HEVC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174231&extension=ts&play_token=3bMLMOiQCV
-#EXTINF:-1 tvg-id="1174226" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 01:45 AM | Como vs Juventus (UK┃ TNT SPORTS 1 HEVC HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174226&extension=ts&play_token=xbJE4Lav1y
-#EXTINF:-1 tvg-id="1311899" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 01:45 AM | Como vs Juventus (UK┃ TNT SPORTS 1 FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311899&extension=ts&play_token=qyNNuNn36A
-#EXTINF:-1 tvg-id="1174236" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 01:45 AM | Como vs Juventus (UK┃ TNT SPORTS 1 HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174236&extension=ts&play_token=i1VIHJSEJx
-#EXTINF:-1 tvg-id="1174218" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 01:45 AM | Como vs Juventus (UK┃ TNT SPORTS 1 RAW 50FPS)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
+#EXTVLCOPT:http-cookie=mac=00:1B:79:44:12:F6; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 9C8F4F434752527C9F7ABD130C38DF1D
 http://localhost/ch/1174218_
-#EXTINF:-1 tvg-id="1174214" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 01:45 AM | Como vs Juventus (UK┃ TNT SPORTS 1 RAW)
+#EXTINF:-1 tvg-id="1174214" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
+#EXTVLCOPT:http-cookie=mac=00:1B:79:44:12:F6; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 9C8F4F434752527C9F7ABD130C38DF1D
 http://localhost/ch/1174214_
-#EXTINF:-1 tvg-id="1311894" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 01:45 AM | Como vs Juventus (UK┃ TNT SPORTS 1 HEVC RAW)
+#EXTINF:-1 tvg-id="1311894" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
+#EXTVLCOPT:http-cookie=mac=00:1B:79:44:12:F6; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 9C8F4F434752527C9F7ABD130C38DF1D
 http://localhost/ch/1311894_
-#EXTINF:-1 tvg-id="1174231" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 01:45 AM | Como vs Juventus (UK┃ TNT SPORTS 1 HEVC FHD)
+#EXTINF:-1 tvg-id="1174231" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
+#EXTVLCOPT:http-cookie=mac=00:1B:79:44:12:F6; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 9C8F4F434752527C9F7ABD130C38DF1D
 http://localhost/ch/1174231_
-#EXTINF:-1 tvg-id="1174226" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 01:45 AM | Como vs Juventus (UK┃ TNT SPORTS 1 HEVC HD)
+#EXTINF:-1 tvg-id="1174226" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
+#EXTVLCOPT:http-cookie=mac=00:1B:79:44:12:F6; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 9C8F4F434752527C9F7ABD130C38DF1D
 http://localhost/ch/1174226_
-#EXTINF:-1 tvg-id="1311899" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 01:45 AM | Como vs Juventus (UK┃ TNT SPORTS 1 FHD)
+#EXTINF:-1 tvg-id="1311899" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
+#EXTVLCOPT:http-cookie=mac=00:1B:79:44:12:F6; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 9C8F4F434752527C9F7ABD130C38DF1D
 http://localhost/ch/1311899_
-#EXTINF:-1 tvg-id="1174236" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 01:45 AM | Como vs Juventus (UK┃ TNT SPORTS 1 HD)
+#EXTINF:-1 tvg-id="1174236" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
+#EXTVLCOPT:http-cookie=mac=00:1B:79:44:12:F6; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 9C8F4F434752527C9F7ABD130C38DF1D
 http://localhost/ch/1174236_
-#EXTINF:-1 tvg-id="1174218" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como - Juventus (UK┃ TNT SPORTS 1 RAW 50FPS)
+#EXTINF:-1 tvg-id="1174218" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174218&extension=ts&play_token=nkxkfwgyEd
-#EXTINF:-1 tvg-id="1174214" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como - Juventus (UK┃ TNT SPORTS 1 RAW)
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 30FD0243A7E6DE5F64741AC51CA873F3
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174218&extension=ts&play_token=IRouYRsyaC
+#EXTINF:-1 tvg-id="1174214" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174214&extension=ts&play_token=RVIMSJcMPv
-#EXTINF:-1 tvg-id="1311894" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como - Juventus (UK┃ TNT SPORTS 1 HEVC RAW)
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 30FD0243A7E6DE5F64741AC51CA873F3
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174214&extension=ts&play_token=wWt804iCbK
+#EXTINF:-1 tvg-id="1311894" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311894&extension=ts&play_token=VKNSmr9WrC
-#EXTINF:-1 tvg-id="1174231" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como - Juventus (UK┃ TNT SPORTS 1 HEVC FHD)
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 30FD0243A7E6DE5F64741AC51CA873F3
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1311894&extension=ts&play_token=CSTzJ6qJbt
+#EXTINF:-1 tvg-id="1174231" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174231&extension=ts&play_token=3bMLMOiQCV
-#EXTINF:-1 tvg-id="1174226" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como - Juventus (UK┃ TNT SPORTS 1 HEVC HD)
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 30FD0243A7E6DE5F64741AC51CA873F3
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174231&extension=ts&play_token=vNwQTjYARl
+#EXTINF:-1 tvg-id="1174226" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174226&extension=ts&play_token=xbJE4Lav1y
-#EXTINF:-1 tvg-id="1311899" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como - Juventus (UK┃ TNT SPORTS 1 FHD)
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 30FD0243A7E6DE5F64741AC51CA873F3
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174226&extension=ts&play_token=2mFbY570ON
+#EXTINF:-1 tvg-id="1311899" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311899&extension=ts&play_token=qyNNuNn36A
-#EXTINF:-1 tvg-id="1174236" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como - Juventus (UK┃ TNT SPORTS 1 HD)
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 30FD0243A7E6DE5F64741AC51CA873F3
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1311899&extension=ts&play_token=DWNvhu8AOX
+#EXTINF:-1 tvg-id="1174236" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174236&extension=ts&play_token=i1VIHJSEJx
-#EXTINF:-1 tvg-id="1174218" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como - Juventus (UK┃ TNT SPORTS 1 RAW 50FPS)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1174218_
-#EXTINF:-1 tvg-id="1174214" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como - Juventus (UK┃ TNT SPORTS 1 RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1174214_
-#EXTINF:-1 tvg-id="1311894" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como - Juventus (UK┃ TNT SPORTS 1 HEVC RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1311894_
-#EXTINF:-1 tvg-id="1174231" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como - Juventus (UK┃ TNT SPORTS 1 HEVC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1174231_
-#EXTINF:-1 tvg-id="1174226" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como - Juventus (UK┃ TNT SPORTS 1 HEVC HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1174226_
-#EXTINF:-1 tvg-id="1311899" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como - Juventus (UK┃ TNT SPORTS 1 FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1311899_
-#EXTINF:-1 tvg-id="1174236" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como - Juventus (UK┃ TNT SPORTS 1 HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1174236_
-#EXTINF:-1 tvg-id="1174218" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como 1907 vs Juventus (UK┃ TNT SPORTS 1 RAW 50FPS)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174218&extension=ts&play_token=nkxkfwgyEd
-#EXTINF:-1 tvg-id="1174214" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como 1907 vs Juventus (UK┃ TNT SPORTS 1 RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174214&extension=ts&play_token=RVIMSJcMPv
-#EXTINF:-1 tvg-id="1311894" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como 1907 vs Juventus (UK┃ TNT SPORTS 1 HEVC RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311894&extension=ts&play_token=VKNSmr9WrC
-#EXTINF:-1 tvg-id="1174231" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como 1907 vs Juventus (UK┃ TNT SPORTS 1 HEVC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174231&extension=ts&play_token=3bMLMOiQCV
-#EXTINF:-1 tvg-id="1174226" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como 1907 vs Juventus (UK┃ TNT SPORTS 1 HEVC HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174226&extension=ts&play_token=xbJE4Lav1y
-#EXTINF:-1 tvg-id="1311899" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como 1907 vs Juventus (UK┃ TNT SPORTS 1 FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311899&extension=ts&play_token=qyNNuNn36A
-#EXTINF:-1 tvg-id="1174236" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como 1907 vs Juventus (UK┃ TNT SPORTS 1 HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 65886BDEFBE748D9E24E14278DDAF779
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174236&extension=ts&play_token=i1VIHJSEJx
-#EXTINF:-1 tvg-id="1174218" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como 1907 vs Juventus (UK┃ TNT SPORTS 1 RAW 50FPS)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1174218_
-#EXTINF:-1 tvg-id="1174214" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como 1907 vs Juventus (UK┃ TNT SPORTS 1 RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1174214_
-#EXTINF:-1 tvg-id="1311894" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como 1907 vs Juventus (UK┃ TNT SPORTS 1 HEVC RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1311894_
-#EXTINF:-1 tvg-id="1174231" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como 1907 vs Juventus (UK┃ TNT SPORTS 1 HEVC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1174231_
-#EXTINF:-1 tvg-id="1174226" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como 1907 vs Juventus (UK┃ TNT SPORTS 1 HEVC HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1174226_
-#EXTINF:-1 tvg-id="1311899" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como 1907 vs Juventus (UK┃ TNT SPORTS 1 FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1311899_
-#EXTINF:-1 tvg-id="1174236" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",30/11 02:45 AM | Como 1907 vs Juventus (UK┃ TNT SPORTS 1 HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2D3DBD6B954EC3886CF0F1BEE765AA58
-http://localhost/ch/1174236_
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 30FD0243A7E6DE5F64741AC51CA873F3
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174236&extension=ts&play_token=fGBF6go5yh
