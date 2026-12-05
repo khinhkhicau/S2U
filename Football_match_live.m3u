@@ -1,51 +1,66 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="1172199" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3ba83cb1fde0f89c.png",05/12 08:00 PM | ┃ LAW LAWSON RED BULL RACING
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D11E85E54AE1AC003641DDBE520023B1
+http://localhost/ch/1172199_
+#EXTINF:-1 tvg-id="36302" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e98ebc59c0ab16ee.png",05/12 08:00 PM | F1 TV┃ LAW LAWSON ┃ RED BULL RACING
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D11E85E54AE1AC003641DDBE520023B1
+http://localhost/ch/36302_
+#EXTINF:-1 tvg-id="760931" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1095186baf544916.png",05/12 08:00 PM | DE┃ F1 TV PRO LAW LAWSON RED BULL RACING
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D11E85E54AE1AC003641DDBE520023B1
+http://localhost/ch/760931_
 #EXTINF:-1 tvg-id="794965" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0494ccf28700b7a5.png",05/12 09:00 PM | ┃ MANCHESTER CITY F.C (MATCH TIME)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer AB918C64F10CF7BF9AAC8C3DFFC6784D
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=794965&extension=ts&play_token=lOIcGnA7kv
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D11E85E54AE1AC003641DDBE520023B1
+http://localhost/ch/794965_
 #EXTINF:-1 tvg-id="1802342" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_22768e98b4115bfd.png",05/12 09:00 PM | PSF04 Arsenal vs Manchester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer AB918C64F10CF7BF9AAC8C3DFFC6784D
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1802342&extension=ts&play_token=nrqoRDiP8q
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D11E85E54AE1AC003641DDBE520023B1
+http://localhost/ch/1802342_
 #EXTINF:-1 tvg-id="1802343" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_22768e98b4115bfd.png",05/12 09:00 PM | PSF05 Arsenal vs Manchester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer AB918C64F10CF7BF9AAC8C3DFFC6784D
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1802343&extension=ts&play_token=JvdQXYFDml
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D11E85E54AE1AC003641DDBE520023B1
+http://localhost/ch/1802343_
 #EXTINF:-1 tvg-id="1802344" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_22768e98b4115bfd.png",05/12 09:00 PM | PSF06 Arsenal vs Manchester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer AB918C64F10CF7BF9AAC8C3DFFC6784D
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1802344&extension=ts&play_token=RntAGurj2l
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D11E85E54AE1AC003641DDBE520023B1
+http://localhost/ch/1802344_
 #EXTINF:-1 tvg-id="1313096" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",05/12 09:00 PM | Live Football 10: Chelsea vs Manchester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer AB918C64F10CF7BF9AAC8C3DFFC6784D
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1313096&extension=ts&play_token=F2XNPCfPho
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D11E85E54AE1AC003641DDBE520023B1
+http://localhost/ch/1313096_
 #EXTINF:-1 tvg-id="794965" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0494ccf28700b7a5.png",05/12 10:00 PM | ┃ MANCHESTER CITY F.C (MATCH TIME)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer AB918C64F10CF7BF9AAC8C3DFFC6784D
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=794965&extension=ts&play_token=lOIcGnA7kv
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D11E85E54AE1AC003641DDBE520023B1
+http://localhost/ch/794965_
 #EXTINF:-1 tvg-id="1802342" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_22768e98b4115bfd.png",05/12 10:00 PM | PSF04 Arsenal vs Manchester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer AB918C64F10CF7BF9AAC8C3DFFC6784D
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1802342&extension=ts&play_token=nrqoRDiP8q
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D11E85E54AE1AC003641DDBE520023B1
+http://localhost/ch/1802342_
 #EXTINF:-1 tvg-id="1802343" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_22768e98b4115bfd.png",05/12 10:00 PM | PSF05 Arsenal vs Manchester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer AB918C64F10CF7BF9AAC8C3DFFC6784D
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1802343&extension=ts&play_token=JvdQXYFDml
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D11E85E54AE1AC003641DDBE520023B1
+http://localhost/ch/1802343_
 #EXTINF:-1 tvg-id="1802344" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_22768e98b4115bfd.png",05/12 10:00 PM | PSF06 Arsenal vs Manchester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer AB918C64F10CF7BF9AAC8C3DFFC6784D
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1802344&extension=ts&play_token=RntAGurj2l
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D11E85E54AE1AC003641DDBE520023B1
+http://localhost/ch/1802344_
 #EXTINF:-1 tvg-id="1313096" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",05/12 10:00 PM | Live Football 10: Chelsea vs Manchester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer AB918C64F10CF7BF9AAC8C3DFFC6784D
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1313096&extension=ts&play_token=F2XNPCfPho
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D11E85E54AE1AC003641DDBE520023B1
+http://localhost/ch/1313096_
