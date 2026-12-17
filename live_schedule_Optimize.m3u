@@ -1,161 +1,231 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="1312031" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",17/12 03:00 AM | Liverpool vs Bournemouth (UK┃ SKY SPORTS FOOTBALL HEVC FHD)
+#EXTINF:-1 tvg-id="902082" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",17/12 07:30 AM | Grand Slam of Curling (CA FR┃ SPORTSNET PACIFIC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=902082&extension=ts&play_token=tFa9eYG9pG
+#EXTINF:-1 tvg-id="902082" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",17/12 07:30 AM | Grand Slam of Curling (CA FR┃ SPORTSNET PACIFIC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1312031_
-#EXTINF:-1 tvg-id="1312047" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",17/12 03:00 AM | Liverpool vs Bournemouth (UK┃ SKY SPORTS FOOTBALL HEVC HD)
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=902082&extension=ts&play_token=kbST1cIB1V
+#EXTINF:-1 tvg-id="902081" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",17/12 07:30 AM | Grand Slam of Curling (CA FR┃ SPORTSNET ONTARIO FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=902081&extension=ts&play_token=2vaAdfwSyv
+#EXTINF:-1 tvg-id="902081" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",17/12 07:30 AM | Grand Slam of Curling (CA FR┃ SPORTSNET ONTARIO FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1312047_
-#EXTINF:-1 tvg-id="394555" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",17/12 03:00 AM | Liverpool vs Bournemouth (UK┃ SKY SPORTS FOOTBALL FHD)
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=902081&extension=ts&play_token=XxTGGkJw7V
+#EXTINF:-1 tvg-id="1174218" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/394555_
-#EXTINF:-1 tvg-id="1312178" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",17/12 03:00 AM | Liverpool vs Bournemouth (UK┃ SKY SPORTS FOOTBALL HD)
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174218&extension=ts&play_token=2YKQ8tluVY
+#EXTINF:-1 tvg-id="1174214" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1312178_
-#EXTINF:-1 tvg-id="394553" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",17/12 03:00 AM | Liverpool vs Bournemouth (UK┃ SKY SPORTS MAIN EVENT FHD)
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174214&extension=ts&play_token=JaR6iUuxqd
+#EXTINF:-1 tvg-id="1311894" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 HEVC RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/394553_
-#EXTINF:-1 tvg-id="1312176" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",17/12 03:00 AM | Liverpool vs Bournemouth (UK┃ SKY SPORTS MAIN EVENT HD)
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311894&extension=ts&play_token=4T00gbAQzX
+#EXTINF:-1 tvg-id="1174231" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1312176_
-#EXTINF:-1 tvg-id="1312008" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6c5cf7e3feb24582.png",17/12 03:00 AM | Liverpool vs Bournemouth (UK┃ SKY SPORTS MAIN EVENTS 4K)
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174231&extension=ts&play_token=QvjjrnFddg
+#EXTINF:-1 tvg-id="1174226" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1312008_
-#EXTINF:-1 tvg-id="1312033" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",17/12 03:00 AM | Liverpool vs Bournemouth (UK┃ SKY SPORTS MAIN EVENTS HEVC FHD)
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174226&extension=ts&play_token=9nGAkJTXjk
+#EXTINF:-1 tvg-id="1311899" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1312033_
-#EXTINF:-1 tvg-id="1312049" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",17/12 03:00 AM | Liverpool vs Bournemouth (UK┃ SKY SPORTS MAIN EVENTS HEVC HD)
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311899&extension=ts&play_token=yPLPxtxnVl
+#EXTINF:-1 tvg-id="1174236" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1312049_
-#EXTINF:-1 tvg-id="902082" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",17/12 03:30 AM | Grand Slam of Curling (CA FR┃ SPORTSNET PACIFIC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/902082_
-#EXTINF:-1 tvg-id="902081" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",17/12 03:30 AM | Grand Slam of Curling (CA FR┃ SPORTSNET ONTARIO FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/902081_
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174236&extension=ts&play_token=qP1qdOXOvA
 #EXTINF:-1 tvg-id="1174218" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174218_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174218&extension=ts&play_token=ZxC3MFXtpz
 #EXTINF:-1 tvg-id="1174214" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174214_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174214&extension=ts&play_token=ICvFDyD2kw
 #EXTINF:-1 tvg-id="1311894" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 HEVC RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1311894_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1311894&extension=ts&play_token=jE2TTyY6sw
 #EXTINF:-1 tvg-id="1174231" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174231_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174231&extension=ts&play_token=oy3s25oxgv
 #EXTINF:-1 tvg-id="1174226" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174226_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174226&extension=ts&play_token=3jesxnL3ns
 #EXTINF:-1 tvg-id="1311899" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1311899_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1311899&extension=ts&play_token=F9WhFoXaLi
 #EXTINF:-1 tvg-id="1174236" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174236_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174236&extension=ts&play_token=orBtqKhJ8Q
+#EXTINF:-1 tvg-id="1174219" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Pafos FC vs Hearts (UK┃ TNT SPORTS 2 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174219&extension=ts&play_token=99wKtU3cqm
+#EXTINF:-1 tvg-id="1174215" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Pafos FC vs Hearts (UK┃ TNT SPORTS 2 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174215&extension=ts&play_token=AwKfc3jQFw
+#EXTINF:-1 tvg-id="1311895" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Pafos FC vs Hearts (UK┃ TNT SPORTS 2 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311895&extension=ts&play_token=BTTtQ740K3
+#EXTINF:-1 tvg-id="1174232" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Pafos FC vs Hearts (UK┃ TNT SPORTS 2 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174232&extension=ts&play_token=WazAWaK5Q2
+#EXTINF:-1 tvg-id="1174227" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Pafos FC vs Hearts (UK┃ TNT SPORTS 2 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174227&extension=ts&play_token=dKTQWEFaFz
+#EXTINF:-1 tvg-id="1311900" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Pafos FC vs Hearts (UK┃ TNT SPORTS 2 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311900&extension=ts&play_token=v9EsyWPWCh
+#EXTINF:-1 tvg-id="1174237" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Pafos FC vs Hearts (UK┃ TNT SPORTS 2 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174237&extension=ts&play_token=5X2JLQgtkI
 #EXTINF:-1 tvg-id="1174219" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Pafos FC vs Hearts (UK┃ TNT SPORTS 2 RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174219_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174219&extension=ts&play_token=ao8iWuiRzj
 #EXTINF:-1 tvg-id="1174215" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Pafos FC vs Hearts (UK┃ TNT SPORTS 2 RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174215_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174215&extension=ts&play_token=SDiF22IRiT
 #EXTINF:-1 tvg-id="1311895" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Pafos FC vs Hearts (UK┃ TNT SPORTS 2 HEVC RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1311895_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1311895&extension=ts&play_token=aNGGmuH3kn
 #EXTINF:-1 tvg-id="1174232" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Pafos FC vs Hearts (UK┃ TNT SPORTS 2 HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174232_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174232&extension=ts&play_token=HiFeIiP6zF
 #EXTINF:-1 tvg-id="1174227" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Pafos FC vs Hearts (UK┃ TNT SPORTS 2 HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174227_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174227&extension=ts&play_token=xX3w1QUmVw
 #EXTINF:-1 tvg-id="1311900" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Pafos FC vs Hearts (UK┃ TNT SPORTS 2 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1311900_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1311900&extension=ts&play_token=IuUTXhyU9p
 #EXTINF:-1 tvg-id="1174237" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Pafos FC vs Hearts (UK┃ TNT SPORTS 2 HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174237_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174237&extension=ts&play_token=kCfEPMzJ6v
+#EXTINF:-1 tvg-id="1174220" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Ajax vs Getafe (UK┃ TNT SPORTS 3 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174220&extension=ts&play_token=dWAqoV2Ybb
+#EXTINF:-1 tvg-id="1174216" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Ajax vs Getafe (UK┃ TNT SPORTS 3 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174216&extension=ts&play_token=PyWybNL59o
+#EXTINF:-1 tvg-id="1311896" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Ajax vs Getafe (UK┃ TNT SPORTS 3 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311896&extension=ts&play_token=jkE3sbCgUP
+#EXTINF:-1 tvg-id="1174233" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Ajax vs Getafe (UK┃ TNT SPORTS 3 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174233&extension=ts&play_token=YWEGLxg0hK
+#EXTINF:-1 tvg-id="1174228" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Ajax vs Getafe (UK┃ TNT SPORTS 3 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174228&extension=ts&play_token=8CPK5OgZgU
+#EXTINF:-1 tvg-id="1311901" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Ajax vs Getafe (UK┃ TNT SPORTS 3 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311901&extension=ts&play_token=6i3NCpTtpB
+#EXTINF:-1 tvg-id="1174238" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Ajax vs Getafe (UK┃ TNT SPORTS 3 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 20D701028463109C338E070308C4CB69
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174238&extension=ts&play_token=MjmDskWQWI
 #EXTINF:-1 tvg-id="1174220" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Ajax vs Getafe (UK┃ TNT SPORTS 3 RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174220_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174220&extension=ts&play_token=FkthLQtuB3
 #EXTINF:-1 tvg-id="1174216" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Ajax vs Getafe (UK┃ TNT SPORTS 3 RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174216_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174216&extension=ts&play_token=LHFAvHixS0
 #EXTINF:-1 tvg-id="1311896" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Ajax vs Getafe (UK┃ TNT SPORTS 3 HEVC RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1311896_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1311896&extension=ts&play_token=Gh2msg7Y1b
 #EXTINF:-1 tvg-id="1174233" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Ajax vs Getafe (UK┃ TNT SPORTS 3 HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174233_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174233&extension=ts&play_token=tRbfCjJgkK
 #EXTINF:-1 tvg-id="1174228" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Ajax vs Getafe (UK┃ TNT SPORTS 3 HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174228_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174228&extension=ts&play_token=KJFCGeL37N
 #EXTINF:-1 tvg-id="1311901" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Ajax vs Getafe (UK┃ TNT SPORTS 3 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1311901_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1311901&extension=ts&play_token=WzqJlzP8sl
 #EXTINF:-1 tvg-id="1174238" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Ajax vs Getafe (UK┃ TNT SPORTS 3 HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer F73B4D588DC37BFD4019780696BFEEAD
-http://localhost/ch/1174238_
+#EXTVLCOPT:http-header=Authorization: Bearer F912433B0B5353932FCD965D1746633B
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174238&extension=ts&play_token=NFrcgb9Cd4
