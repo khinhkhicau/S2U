@@ -1,316 +1,631 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="1174213" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS ULTIMATE 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174213&extension=ts&play_token=61qd0J0znn
+#EXTINF:-1 tvg-id="1174213" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS ULTIMATE 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1174213_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174213&extension=ts&play_token=GmSrXrthNx
+#EXTINF:-1 tvg-id="1174218" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174218&extension=ts&play_token=ploA7a8aTF
+#EXTINF:-1 tvg-id="1174214" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174214&extension=ts&play_token=zyIT7P8J8O
+#EXTINF:-1 tvg-id="1311894" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311894&extension=ts&play_token=AL0X9yjRY8
+#EXTINF:-1 tvg-id="1174231" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174231&extension=ts&play_token=InRmgiRgXX
+#EXTINF:-1 tvg-id="1174226" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174226&extension=ts&play_token=Grdt2Ats8O
+#EXTINF:-1 tvg-id="1311899" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311899&extension=ts&play_token=MCbzTvb34D
+#EXTINF:-1 tvg-id="1174236" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174236&extension=ts&play_token=ED8QOgRhQA
 #EXTINF:-1 tvg-id="1174218" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1174218_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174218&extension=ts&play_token=MUar5omJES
 #EXTINF:-1 tvg-id="1174214" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1174214_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174214&extension=ts&play_token=VJBOH9Ihn2
 #EXTINF:-1 tvg-id="1311894" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HEVC RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1311894_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1311894&extension=ts&play_token=5P4gi9Hzyo
 #EXTINF:-1 tvg-id="1174231" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1174231_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174231&extension=ts&play_token=sZEtsepCSM
 #EXTINF:-1 tvg-id="1174226" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1174226_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174226&extension=ts&play_token=Oi4Q6OnGjW
 #EXTINF:-1 tvg-id="1311899" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1311899_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1311899&extension=ts&play_token=pO1rUc4xYV
 #EXTINF:-1 tvg-id="1174236" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 06:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1174236_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174236&extension=ts&play_token=ok8eNkAgiu
+#EXTINF:-1 tvg-id="382836" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png",19/12 07:30 PM | Brentford vs Newcastle United (HK┃ NOW SPORTS EPL 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=382836&extension=ts&play_token=UVLSyw0OUo
 #EXTINF:-1 tvg-id="382836" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png",19/12 07:30 PM | Brentford vs Newcastle United (HK┃ NOW SPORTS EPL 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/382836_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=382836&extension=ts&play_token=OpMOsW0rWR
+#EXTINF:-1 tvg-id="1174218" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174218&extension=ts&play_token=ploA7a8aTF
+#EXTINF:-1 tvg-id="1174214" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174214&extension=ts&play_token=zyIT7P8J8O
+#EXTINF:-1 tvg-id="1311894" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311894&extension=ts&play_token=AL0X9yjRY8
+#EXTINF:-1 tvg-id="1174231" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174231&extension=ts&play_token=InRmgiRgXX
+#EXTINF:-1 tvg-id="1174226" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174226&extension=ts&play_token=Grdt2Ats8O
+#EXTINF:-1 tvg-id="1311899" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311899&extension=ts&play_token=MCbzTvb34D
+#EXTINF:-1 tvg-id="1174236" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174236&extension=ts&play_token=ED8QOgRhQA
 #EXTINF:-1 tvg-id="1174218" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1174218_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174218&extension=ts&play_token=MUar5omJES
 #EXTINF:-1 tvg-id="1174214" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1174214_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174214&extension=ts&play_token=VJBOH9Ihn2
 #EXTINF:-1 tvg-id="1311894" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HEVC RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1311894_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1311894&extension=ts&play_token=5P4gi9Hzyo
 #EXTINF:-1 tvg-id="1174231" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1174231_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174231&extension=ts&play_token=sZEtsepCSM
 #EXTINF:-1 tvg-id="1174226" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1174226_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174226&extension=ts&play_token=Oi4Q6OnGjW
 #EXTINF:-1 tvg-id="1311899" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1311899_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1311899&extension=ts&play_token=pO1rUc4xYV
 #EXTINF:-1 tvg-id="1174236" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS 1 HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1174236_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174236&extension=ts&play_token=ok8eNkAgiu
+#EXTINF:-1 tvg-id="1174213" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS ULTIMATE 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174213&extension=ts&play_token=61qd0J0znn
 #EXTINF:-1 tvg-id="1174213" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ TNT SPORTS ULTIMATE 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1174213_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174213&extension=ts&play_token=GmSrXrthNx
+#EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ HUB PREMIER 1 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1314077&extension=ts&play_token=usnKWGGf95
 #EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",19/12 07:30 PM | Brentford vs Newcastle United (UK┃ HUB PREMIER 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1314077_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1314077&extension=ts&play_token=H6FKQz5MMv
+#EXTINF:-1 tvg-id="1314079" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_be3ebe3aff8a247d.png",19/12 10:00 PM | Leeds United - Fulham (UK┃ HUB PREMIER 3 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1314079&extension=ts&play_token=LAmjemSNqI
 #EXTINF:-1 tvg-id="1314079" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_be3ebe3aff8a247d.png",19/12 10:00 PM | Leeds United - Fulham (UK┃ HUB PREMIER 3 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1314079_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1314079&extension=ts&play_token=FsX6ZqxKuk
+#EXTINF:-1 tvg-id="382836" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png",19/12 10:00 PM | Manchester City vs Hull City (HK┃ NOW SPORTS EPL 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=382836&extension=ts&play_token=UVLSyw0OUo
 #EXTINF:-1 tvg-id="382836" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png",19/12 10:00 PM | Manchester City vs Hull City (HK┃ NOW SPORTS EPL 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/382836_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=382836&extension=ts&play_token=OpMOsW0rWR
+#EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",19/12 10:00 PM | Manchester City vs Hull City (UK┃ HUB PREMIER 1 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1314077&extension=ts&play_token=usnKWGGf95
 #EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",19/12 10:00 PM | Manchester City vs Hull City (UK┃ HUB PREMIER 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1314077_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1314077&extension=ts&play_token=H6FKQz5MMv
+#EXTINF:-1 tvg-id="858577" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af2cc8b4e6c85846.png",19/12 10:00 PM | Manchester City vs Hull City (USA┃ NBC SPORTS NETWORK HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=858577&extension=ts&play_token=zYZd9JGwsu
 #EXTINF:-1 tvg-id="858577" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af2cc8b4e6c85846.png",19/12 10:00 PM | Manchester City vs Hull City (USA┃ NBC SPORTS NETWORK HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/858577_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=858577&extension=ts&play_token=s4L0fLmOtX
+#EXTINF:-1 tvg-id="1314088" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",19/12 10:00 PM | Bournemouth vs Coventry City (UK┃ HUB PREMIER 2 4K UHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1314088&extension=ts&play_token=ipZ4fpWWzH
+#EXTINF:-1 tvg-id="1314078" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7e8623d5d27943dd.png",19/12 10:00 PM | Bournemouth vs Coventry City (UK┃ HUB PREMIER 2 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1314078&extension=ts&play_token=5qJfJYTyH0
 #EXTINF:-1 tvg-id="1314088" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",19/12 10:00 PM | Bournemouth vs Coventry City (UK┃ HUB PREMIER 2 4K UHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1314088_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1314088&extension=ts&play_token=9gvobRarLW
 #EXTINF:-1 tvg-id="1314078" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7e8623d5d27943dd.png",19/12 10:00 PM | Bournemouth vs Coventry City (UK┃ HUB PREMIER 2 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1314078_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1314078&extension=ts&play_token=3O72q6YTr8
+#EXTINF:-1 tvg-id="858577" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af2cc8b4e6c85846.png",19/12 10:00 PM | Bournemouth vs Coventry City (USA┃ NBC SPORTS NETWORK HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=858577&extension=ts&play_token=zYZd9JGwsu
 #EXTINF:-1 tvg-id="858577" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af2cc8b4e6c85846.png",19/12 10:00 PM | Bournemouth vs Coventry City (USA┃ NBC SPORTS NETWORK HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/858577_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=858577&extension=ts&play_token=s4L0fLmOtX
+#EXTINF:-1 tvg-id="394553" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENT FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=394553&extension=ts&play_token=SqkRFRNsXn
+#EXTINF:-1 tvg-id="1312176" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENT HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312176&extension=ts&play_token=yFgjI3Ed2S
 #EXTINF:-1 tvg-id="394553" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENT FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/394553_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=394553&extension=ts&play_token=QIyBJeOC0w
 #EXTINF:-1 tvg-id="1312176" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENT HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312176_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312176&extension=ts&play_token=z3Bnkk8Nj2
+#EXTINF:-1 tvg-id="1312008" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6c5cf7e3feb24582.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENTS 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312008&extension=ts&play_token=GdYtVpnczo
+#EXTINF:-1 tvg-id="1312033" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENTS HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312033&extension=ts&play_token=6L1q1NNs23
+#EXTINF:-1 tvg-id="1312049" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENTS HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312049&extension=ts&play_token=verArxYKAo
 #EXTINF:-1 tvg-id="1312008" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6c5cf7e3feb24582.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENTS 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312008_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312008&extension=ts&play_token=Nji7td4iOS
 #EXTINF:-1 tvg-id="1312033" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENTS HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312033_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312033&extension=ts&play_token=uFqSzTVDyW
 #EXTINF:-1 tvg-id="1312049" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENTS HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312049_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312049&extension=ts&play_token=6EX9uFoK5q
+#EXTINF:-1 tvg-id="1312036" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=ZZXtYu3irK
+#EXTINF:-1 tvg-id="1312048" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312048&extension=ts&play_token=PVMKKMoyzq
+#EXTINF:-1 tvg-id="394557" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=394557&extension=ts&play_token=0y1JdCQweC
+#EXTINF:-1 tvg-id="1312177" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312177&extension=ts&play_token=vAK8SwWSTD
 #EXTINF:-1 tvg-id="1312036" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312036_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312036&extension=ts&play_token=Jmzf5Temvq
 #EXTINF:-1 tvg-id="1312048" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312048_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312048&extension=ts&play_token=BiB5BDuMZI
 #EXTINF:-1 tvg-id="394557" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/394557_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=394557&extension=ts&play_token=IqFFaIEif9
 #EXTINF:-1 tvg-id="1312177" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312177_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312177&extension=ts&play_token=PToz7S3C99
+#EXTINF:-1 tvg-id="1312002" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a08241e5309d79ac.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAUGE 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312002&extension=ts&play_token=GEE67oCPMy
 #EXTINF:-1 tvg-id="1312002" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a08241e5309d79ac.png",19/12 11:30 PM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAUGE 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312002_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312002&extension=ts&play_token=GElblewCZD
+#EXTINF:-1 tvg-id="1312031" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",19/12 11:30 PM | Red Bull Leipzig vs Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312031&extension=ts&play_token=n7xWm7RqtO
+#EXTINF:-1 tvg-id="1312047" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",19/12 11:30 PM | Red Bull Leipzig vs Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312047&extension=ts&play_token=KaoB1QgTaO
+#EXTINF:-1 tvg-id="394555" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",19/12 11:30 PM | Red Bull Leipzig vs Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=394555&extension=ts&play_token=ZuZ497ZyyK
+#EXTINF:-1 tvg-id="1312178" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",19/12 11:30 PM | Red Bull Leipzig vs Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312178&extension=ts&play_token=orKxB1E2tJ
 #EXTINF:-1 tvg-id="1312031" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",19/12 11:30 PM | Red Bull Leipzig vs Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312031_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312031&extension=ts&play_token=EWWim41WEx
 #EXTINF:-1 tvg-id="1312047" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",19/12 11:30 PM | Red Bull Leipzig vs Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312047_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312047&extension=ts&play_token=0Wyj7wKn19
 #EXTINF:-1 tvg-id="394555" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",19/12 11:30 PM | Red Bull Leipzig vs Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/394555_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=394555&extension=ts&play_token=tDYE5sPoMg
 #EXTINF:-1 tvg-id="1312178" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",19/12 11:30 PM | Red Bull Leipzig vs Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312178_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312178&extension=ts&play_token=GsYJtIFyWr
+#EXTINF:-1 tvg-id="1312031" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",20/12 12:30 AM | RB Leipzig - Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312031&extension=ts&play_token=n7xWm7RqtO
+#EXTINF:-1 tvg-id="1312047" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",20/12 12:30 AM | RB Leipzig - Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312047&extension=ts&play_token=KaoB1QgTaO
+#EXTINF:-1 tvg-id="394555" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",20/12 12:30 AM | RB Leipzig - Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=394555&extension=ts&play_token=ZuZ497ZyyK
+#EXTINF:-1 tvg-id="1312178" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",20/12 12:30 AM | RB Leipzig - Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312178&extension=ts&play_token=orKxB1E2tJ
 #EXTINF:-1 tvg-id="1312031" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",20/12 12:30 AM | RB Leipzig - Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312031_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312031&extension=ts&play_token=EWWim41WEx
 #EXTINF:-1 tvg-id="1312047" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",20/12 12:30 AM | RB Leipzig - Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312047_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312047&extension=ts&play_token=0Wyj7wKn19
 #EXTINF:-1 tvg-id="394555" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",20/12 12:30 AM | RB Leipzig - Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/394555_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=394555&extension=ts&play_token=tDYE5sPoMg
 #EXTINF:-1 tvg-id="1312178" group-title="⚽️🇩🇪|Live Bundesliga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dab73cf4c26576cc.png",20/12 12:30 AM | RB Leipzig - Borussia Dortmund (UK┃ SKY SPORTS FOOTBALL HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312178_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312178&extension=ts&play_token=GsYJtIFyWr
+#EXTINF:-1 tvg-id="382836" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (HK┃ NOW SPORTS EPL 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=382836&extension=ts&play_token=UVLSyw0OUo
 #EXTINF:-1 tvg-id="382836" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (HK┃ NOW SPORTS EPL 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/382836_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=382836&extension=ts&play_token=OpMOsW0rWR
+#EXTINF:-1 tvg-id="394553" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENT FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=394553&extension=ts&play_token=SqkRFRNsXn
+#EXTINF:-1 tvg-id="1312176" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENT HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312176&extension=ts&play_token=yFgjI3Ed2S
 #EXTINF:-1 tvg-id="394553" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENT FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/394553_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=394553&extension=ts&play_token=QIyBJeOC0w
 #EXTINF:-1 tvg-id="1312176" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENT HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312176_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312176&extension=ts&play_token=z3Bnkk8Nj2
+#EXTINF:-1 tvg-id="1312008" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6c5cf7e3feb24582.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENTS 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312008&extension=ts&play_token=GdYtVpnczo
+#EXTINF:-1 tvg-id="1312033" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENTS HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312033&extension=ts&play_token=6L1q1NNs23
+#EXTINF:-1 tvg-id="1312049" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENTS HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312049&extension=ts&play_token=verArxYKAo
 #EXTINF:-1 tvg-id="1312008" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6c5cf7e3feb24582.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENTS 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312008_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312008&extension=ts&play_token=Nji7td4iOS
 #EXTINF:-1 tvg-id="1312033" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENTS HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312033_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312033&extension=ts&play_token=uFqSzTVDyW
 #EXTINF:-1 tvg-id="1312049" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS MAIN EVENTS HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312049_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312049&extension=ts&play_token=6EX9uFoK5q
+#EXTINF:-1 tvg-id="1312036" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=ZZXtYu3irK
+#EXTINF:-1 tvg-id="1312048" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312048&extension=ts&play_token=PVMKKMoyzq
+#EXTINF:-1 tvg-id="394557" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=394557&extension=ts&play_token=0y1JdCQweC
+#EXTINF:-1 tvg-id="1312177" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312177&extension=ts&play_token=vAK8SwWSTD
 #EXTINF:-1 tvg-id="1312036" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312036_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312036&extension=ts&play_token=Jmzf5Temvq
 #EXTINF:-1 tvg-id="1312048" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312048_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312048&extension=ts&play_token=BiB5BDuMZI
 #EXTINF:-1 tvg-id="394557" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/394557_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=394557&extension=ts&play_token=IqFFaIEif9
 #EXTINF:-1 tvg-id="1312177" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAGUE HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312177_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312177&extension=ts&play_token=PToz7S3C99
+#EXTINF:-1 tvg-id="1312002" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a08241e5309d79ac.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAUGE 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312002&extension=ts&play_token=GEE67oCPMy
 #EXTINF:-1 tvg-id="1312002" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a08241e5309d79ac.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ SKY SPORTS PREMIER LEAUGE 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312002_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312002&extension=ts&play_token=GElblewCZD
+#EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ HUB PREMIER 1 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1314077&extension=ts&play_token=usnKWGGf95
 #EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (UK┃ HUB PREMIER 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1314077_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1314077&extension=ts&play_token=H6FKQz5MMv
+#EXTINF:-1 tvg-id="858577" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af2cc8b4e6c85846.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (USA┃ NBC SPORTS NETWORK HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=858577&extension=ts&play_token=zYZd9JGwsu
 #EXTINF:-1 tvg-id="858577" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af2cc8b4e6c85846.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (USA┃ NBC SPORTS NETWORK HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/858577_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=858577&extension=ts&play_token=s4L0fLmOtX
+#EXTINF:-1 tvg-id="858533" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d5d68be88fdf6cd1.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (USA┃ NBA TV HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=858533&extension=ts&play_token=mUu3bvlgEM
 #EXTINF:-1 tvg-id="858533" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d5d68be88fdf6cd1.png",20/12 12:30 AM | Liverpool vs Tottenham Hotspur (USA┃ NBA TV HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/858533_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=858533&extension=ts&play_token=SaE0QlW15P
+#EXTINF:-1 tvg-id="1312004" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8b44e8205df97651.png",20/12 01:15 AM | One Last Backhand (UK┃ SKY SPORTS TENNIS RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312004&extension=ts&play_token=F1T5wzhh0z
+#EXTINF:-1 tvg-id="1312026" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",20/12 01:15 AM | One Last Backhand (UK┃ SKY SPORTS TENNIS HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312026&extension=ts&play_token=xR0mWOgFww
+#EXTINF:-1 tvg-id="1312043" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",20/12 01:15 AM | One Last Backhand (UK┃ SKY SPORTS TENNIS HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312043&extension=ts&play_token=ayqpzkQX0L
+#EXTINF:-1 tvg-id="394549" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",20/12 01:15 AM | One Last Backhand (UK┃ SKY SPORTS TENNIS FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=394549&extension=ts&play_token=JIX2xq6FMW
+#EXTINF:-1 tvg-id="1312186" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",20/12 01:15 AM | One Last Backhand (UK┃ SKY SPORTS TENNIS HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312186&extension=ts&play_token=bPzRLbdbZV
 #EXTINF:-1 tvg-id="1312004" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8b44e8205df97651.png",20/12 01:15 AM | One Last Backhand (UK┃ SKY SPORTS TENNIS RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312004_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312004&extension=ts&play_token=7b48Cgb8jx
 #EXTINF:-1 tvg-id="1312026" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",20/12 01:15 AM | One Last Backhand (UK┃ SKY SPORTS TENNIS HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312026_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312026&extension=ts&play_token=AXYpRMQn3g
 #EXTINF:-1 tvg-id="1312043" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",20/12 01:15 AM | One Last Backhand (UK┃ SKY SPORTS TENNIS HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312043_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312043&extension=ts&play_token=0aOGEczKPk
 #EXTINF:-1 tvg-id="394549" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",20/12 01:15 AM | One Last Backhand (UK┃ SKY SPORTS TENNIS FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/394549_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=394549&extension=ts&play_token=I8Twx97fSG
 #EXTINF:-1 tvg-id="1312186" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",20/12 01:15 AM | One Last Backhand (UK┃ SKY SPORTS TENNIS HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/1312186_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312186&extension=ts&play_token=CJXt6uj9Vz
+#EXTINF:-1 tvg-id="858554" group-title="⚽️🇪🇦|Live La Liga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_69efd116637730cb.png",20/12 03:00 AM | FC Barcelona - Real Sociedad (USA┃ ESPN HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83480DB65A3CFFC4077173F267B07272
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=858554&extension=ts&play_token=YoPUbTZa9H
 #EXTINF:-1 tvg-id="858554" group-title="⚽️🇪🇦|Live La Liga" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_69efd116637730cb.png",20/12 03:00 AM | FC Barcelona - Real Sociedad (USA┃ ESPN HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B6D6672D02A26921DC85E7050B5A4CF7
-http://localhost/ch/858554_
+#EXTVLCOPT:http-header=Authorization: Bearer E437F4B52A42729B656B5B62CE5E5675
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=858554&extension=ts&play_token=tfGC92SRYl
