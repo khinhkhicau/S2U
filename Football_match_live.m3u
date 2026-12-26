@@ -1,36 +1,881 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="1314038" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fc2e0d67eea465ac.png",21/12 03:00 AM | ┃ LA LIGA REAL MADRID FHD
+#EXTINF:-1 tvg-id="2047104" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Max.png",26/12 06:30 PM | ASTON VILLA LEEDS UNITED 8K : MAX 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2047104&extension=ts&play_token=k2fFYHxobx
+#EXTINF:-1 tvg-id="2047101" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Max.png",26/12 06:30 PM | ASTON VILLA LEEDS UNITED XTRA TIME 8K : MAX 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2047101&extension=ts&play_token=vmtHR6merF
+#EXTINF:-1 tvg-id="1909974" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",26/12 06:30 PM | AU (STAN 02) Aston Villa v Leeds United Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909974&extension=ts&play_token=xRXNr9VZ31
+#EXTINF:-1 tvg-id="2145052" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",26/12 06:30 PM | Aston Villa vs Leeds United || Arabic Studio | 8K MENA: AR 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145052&extension=ts&play_token=pzGIXLNE5p
+#EXTINF:-1 tvg-id="2062305" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 06:30 PM | Villa vs. Leeds all | 8K CA: SOCCER 26
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062305&extension=ts&play_token=7mNHzp2w3Z
+#EXTINF:-1 tvg-id="2072539" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 06:30 PM | Villa vs. Leeds all | 8K ES: SOCCER 14
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072539&extension=ts&play_token=q33w5tEQaY
+#EXTINF:-1 tvg-id="2055031" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 06:30 PM | Villa vs. Leeds all | 8K DE: SOCCER 21
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055031&extension=ts&play_token=fR26iDYUTN
+#EXTINF:-1 tvg-id="2058544" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 06:30 PM | Villa v Leeds all | 8K NL: SOCCER 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2058544&extension=ts&play_token=pRr9anZ14E
+#EXTINF:-1 tvg-id="2047104" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Max.png",26/12 07:30 PM | ASTON VILLA LEEDS UNITED 8K : MAX 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2047104&extension=ts&play_token=k2fFYHxobx
+#EXTINF:-1 tvg-id="2047101" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Max.png",26/12 07:30 PM | ASTON VILLA LEEDS UNITED XTRA TIME 8K : MAX 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2047101&extension=ts&play_token=vmtHR6merF
+#EXTINF:-1 tvg-id="1909974" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",26/12 07:30 PM | AU (STAN 02) Aston Villa v Leeds United Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909974&extension=ts&play_token=xRXNr9VZ31
+#EXTINF:-1 tvg-id="2145052" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",26/12 07:30 PM | Aston Villa vs Leeds United || Arabic Studio | 8K MENA: AR 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145052&extension=ts&play_token=pzGIXLNE5p
+#EXTINF:-1 tvg-id="2062305" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 07:30 PM | Villa vs. Leeds all | 8K CA: SOCCER 26
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062305&extension=ts&play_token=7mNHzp2w3Z
+#EXTINF:-1 tvg-id="2072539" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 07:30 PM | Villa vs. Leeds all | 8K ES: SOCCER 14
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072539&extension=ts&play_token=q33w5tEQaY
+#EXTINF:-1 tvg-id="2055031" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 07:30 PM | Villa vs. Leeds all | 8K DE: SOCCER 21
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055031&extension=ts&play_token=fR26iDYUTN
+#EXTINF:-1 tvg-id="2058544" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 07:30 PM | Villa v Leeds all | 8K NL: SOCCER 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2058544&extension=ts&play_token=pRr9anZ14E
+#EXTINF:-1 tvg-id="1910875" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Peacock.png",26/12 09:00 PM | US (Peacock 002) Fulham v. Brighton ( :05)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1910875&extension=ts&play_token=PUKtwsaVXQ
+#EXTINF:-1 tvg-id="1909968" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",26/12 09:00 PM | AU (STAN 08) Fulham v Brighton & Hove Albion Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909968&extension=ts&play_token=iYtMUSZxnk
+#EXTINF:-1 tvg-id="2145048" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",26/12 09:00 PM | Fulham vs Brighton & Hove Albion || Dual Audio | 8K MENA: AR 7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145048&extension=ts&play_token=HLfpzANBDI
+#EXTINF:-1 tvg-id="2062112" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Fulham vs. Brighton all | 8K US: SOCCER 18
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062112&extension=ts&play_token=VCjZLFpWQD
+#EXTINF:-1 tvg-id="2072529" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Fulham vs. Brighton all | 8K ES: SOCCER 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072529&extension=ts&play_token=BuS6prR9pY
+#EXTINF:-1 tvg-id="2055025" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Fulham vs. Brighton all | 8K DE: SOCCER 27
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055025&extension=ts&play_token=ChQhYuVayV
+#EXTINF:-1 tvg-id="1600056" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/viaplay-logo.png",26/12 09:00 PM | FULHAM BRIGHTON (NL) 8K NL: VIAPLAY 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1600056&extension=ts&play_token=hIanSOdeQh
+#EXTINF:-1 tvg-id="2025566" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/VIAPLAY.png",26/12 09:00 PM | Fulham vs Brighton @ :Viaplay NL 05
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2025566&extension=ts&play_token=oQ2wcUKaaL
+#EXTINF:-1 tvg-id="1910874" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Peacock.png",26/12 09:00 PM | US (Peacock 003) Ipswich Town v. Brentford ( :10)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1910874&extension=ts&play_token=cJFadbEawU
+#EXTINF:-1 tvg-id="1909969" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",26/12 09:00 PM | AU (STAN 07) Ipswich Town v Brentford Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909969&extension=ts&play_token=yXIEHk2Zjn
+#EXTINF:-1 tvg-id="2145049" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",26/12 09:00 PM | Ipswich Town vs Brentford || Dual Audio | 8K MENA: AR 6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145049&extension=ts&play_token=WXpZaOG8et
+#EXTINF:-1 tvg-id="2062111" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Ipswich vs. Brentford all | 8K US: SOCCER 19
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062111&extension=ts&play_token=VpoUJtNjIO
+#EXTINF:-1 tvg-id="2062304" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Ipswich vs. Brentford all | 8K CA: SOCCER 27
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062304&extension=ts&play_token=kwr1Vm8b9R
+#EXTINF:-1 tvg-id="2072528" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Ipswich vs. Brentford all | 8K ES: SOCCER 25
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072528&extension=ts&play_token=0scOMMYjKQ
+#EXTINF:-1 tvg-id="2055024" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Ipswich vs. Brentford all | 8K DE: SOCCER 28
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055024&extension=ts&play_token=wgBFoZZxVN
+#EXTINF:-1 tvg-id="1592449" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/viaplay-logo.png",26/12 09:00 PM | IPSWICH BRENTFORD (NL) 8K NL: VIAPLAY 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1592449&extension=ts&play_token=LA1Jrh6QOW
+#EXTINF:-1 tvg-id="2025567" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/VIAPLAY.png",26/12 09:00 PM | Ipswich vs Brentford @ :Viaplay NL 04
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2025567&extension=ts&play_token=1cUauCZqCd
+#EXTINF:-1 tvg-id="1909967" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",26/12 09:00 PM | AU (STAN 09) Goal Rush: Spurs v Bournemouth • 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909967&extension=ts&play_token=nDLg0ZRIx9
+#EXTINF:-1 tvg-id="1909970" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",26/12 09:00 PM | AU (STAN 06) Tottenham Hotspur v Bournemouth Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909970&extension=ts&play_token=UYPYYlVmh4
+#EXTINF:-1 tvg-id="2145050" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",26/12 09:00 PM | Tottenham Hotspur vs AFC Bournemouth || Arabic Studio | 8K MENA: AR 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145050&extension=ts&play_token=345WwZFZbv
+#EXTINF:-1 tvg-id="2062113" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Spurs vs. Bournemouth all | 8K US: SOCCER 17
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062113&extension=ts&play_token=M9GV8iJhFB
+#EXTINF:-1 tvg-id="2062296" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Spurs vs. Bournemouth all | 8K CA: SOCCER 35
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062296&extension=ts&play_token=TV1o6NNIMP
+#EXTINF:-1 tvg-id="2072530" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Spurs vs. Bournemouth all | 8K ES: SOCCER 23
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072530&extension=ts&play_token=pVcC71UiLG
+#EXTINF:-1 tvg-id="2055027" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Spurs vs. Bournemouth all | 8K DE: SOCCER 25
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055027&extension=ts&play_token=NPItjiICm9
+#EXTINF:-1 tvg-id="1592448" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/viaplay-logo.png",26/12 09:00 PM | TOTTENHAM BOURNEMOUTH (NL) 8K NL: VIAPLAY 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1592448&extension=ts&play_token=TSSKjSL1AL
+#EXTINF:-1 tvg-id="2058539" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Spurs vs. Bournemouth all | 8K NL: SOCCER 9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2058539&extension=ts&play_token=x8XKeylU1H
+#EXTINF:-1 tvg-id="2025568" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/VIAPLAY.png",26/12 09:00 PM | Tottenham vs Bournemouth @ :Viaplay NL 03
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2025568&extension=ts&play_token=Yq0OfFw6wL
+#EXTINF:-1 tvg-id="1909971" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",26/12 09:00 PM | AU (STAN 05) Everton v Sunderland Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909971&extension=ts&play_token=usZ9XsQpss
+#EXTINF:-1 tvg-id="2145047" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",26/12 09:00 PM | Everton vs Sunderland || Dual Audio | 8K MENA: AR 8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145047&extension=ts&play_token=broRXtfcgJ
+#EXTINF:-1 tvg-id="2062316" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Everton vs. Sunderland all | 8K CA: SOCCER 15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062316&extension=ts&play_token=NGmb75n3yb
+#EXTINF:-1 tvg-id="2072531" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Everton vs. Sunderland all | 8K ES: SOCCER 22
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072531&extension=ts&play_token=1NuHLkMc6o
+#EXTINF:-1 tvg-id="2055026" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 09:00 PM | Everton vs. Sunderland all | 8K DE: SOCCER 26
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055026&extension=ts&play_token=BwmXjrelZ6
+#EXTINF:-1 tvg-id="1592450" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/viaplay-logo.png",26/12 09:00 PM | EVERTON SUNDERLAND (NL) 8K NL: VIAPLAY 6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1592450&extension=ts&play_token=cU1o1AMWcI
+#EXTINF:-1 tvg-id="2025565" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/VIAPLAY.png",26/12 09:00 PM | Everton vs Sunderland @ :Viaplay NL 06
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2025565&extension=ts&play_token=5m72LiUBlv
+#EXTINF:-1 tvg-id="1910875" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Peacock.png",26/12 10:00 PM | US (Peacock 002) Fulham v. Brighton ( :05)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1910875&extension=ts&play_token=PUKtwsaVXQ
+#EXTINF:-1 tvg-id="1909968" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",26/12 10:00 PM | AU (STAN 08) Fulham v Brighton & Hove Albion Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909968&extension=ts&play_token=iYtMUSZxnk
+#EXTINF:-1 tvg-id="2145048" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",26/12 10:00 PM | Fulham vs Brighton & Hove Albion || Dual Audio | 8K MENA: AR 7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145048&extension=ts&play_token=HLfpzANBDI
+#EXTINF:-1 tvg-id="2062112" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Fulham vs. Brighton all | 8K US: SOCCER 18
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062112&extension=ts&play_token=VCjZLFpWQD
+#EXTINF:-1 tvg-id="2072529" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Fulham vs. Brighton all | 8K ES: SOCCER 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072529&extension=ts&play_token=BuS6prR9pY
+#EXTINF:-1 tvg-id="2055025" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Fulham vs. Brighton all | 8K DE: SOCCER 27
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055025&extension=ts&play_token=ChQhYuVayV
+#EXTINF:-1 tvg-id="1600056" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/viaplay-logo.png",26/12 10:00 PM | FULHAM BRIGHTON (NL) 8K NL: VIAPLAY 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1600056&extension=ts&play_token=hIanSOdeQh
+#EXTINF:-1 tvg-id="2025566" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/VIAPLAY.png",26/12 10:00 PM | Fulham vs Brighton @ :Viaplay NL 05
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2025566&extension=ts&play_token=oQ2wcUKaaL
+#EXTINF:-1 tvg-id="1910874" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Peacock.png",26/12 10:00 PM | US (Peacock 003) Ipswich Town v. Brentford ( :10)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1910874&extension=ts&play_token=cJFadbEawU
+#EXTINF:-1 tvg-id="1909969" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",26/12 10:00 PM | AU (STAN 07) Ipswich Town v Brentford Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909969&extension=ts&play_token=yXIEHk2Zjn
+#EXTINF:-1 tvg-id="2145049" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",26/12 10:00 PM | Ipswich Town vs Brentford || Dual Audio | 8K MENA: AR 6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145049&extension=ts&play_token=WXpZaOG8et
+#EXTINF:-1 tvg-id="2062111" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Ipswich vs. Brentford all | 8K US: SOCCER 19
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062111&extension=ts&play_token=VpoUJtNjIO
+#EXTINF:-1 tvg-id="2062304" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Ipswich vs. Brentford all | 8K CA: SOCCER 27
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062304&extension=ts&play_token=kwr1Vm8b9R
+#EXTINF:-1 tvg-id="2072528" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Ipswich vs. Brentford all | 8K ES: SOCCER 25
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072528&extension=ts&play_token=0scOMMYjKQ
+#EXTINF:-1 tvg-id="2055024" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Ipswich vs. Brentford all | 8K DE: SOCCER 28
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055024&extension=ts&play_token=wgBFoZZxVN
+#EXTINF:-1 tvg-id="1592449" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/viaplay-logo.png",26/12 10:00 PM | IPSWICH BRENTFORD (NL) 8K NL: VIAPLAY 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1592449&extension=ts&play_token=LA1Jrh6QOW
+#EXTINF:-1 tvg-id="2025567" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/VIAPLAY.png",26/12 10:00 PM | Ipswich vs Brentford @ :Viaplay NL 04
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2025567&extension=ts&play_token=1cUauCZqCd
+#EXTINF:-1 tvg-id="1909967" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",26/12 10:00 PM | AU (STAN 09) Goal Rush: Spurs v Bournemouth • 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909967&extension=ts&play_token=nDLg0ZRIx9
+#EXTINF:-1 tvg-id="1909970" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",26/12 10:00 PM | AU (STAN 06) Tottenham Hotspur v Bournemouth Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909970&extension=ts&play_token=UYPYYlVmh4
+#EXTINF:-1 tvg-id="2145050" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",26/12 10:00 PM | Tottenham Hotspur vs AFC Bournemouth || Arabic Studio | 8K MENA: AR 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145050&extension=ts&play_token=345WwZFZbv
+#EXTINF:-1 tvg-id="2062113" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Spurs vs. Bournemouth all | 8K US: SOCCER 17
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062113&extension=ts&play_token=M9GV8iJhFB
+#EXTINF:-1 tvg-id="2062296" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Spurs vs. Bournemouth all | 8K CA: SOCCER 35
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062296&extension=ts&play_token=TV1o6NNIMP
+#EXTINF:-1 tvg-id="2072530" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Spurs vs. Bournemouth all | 8K ES: SOCCER 23
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072530&extension=ts&play_token=pVcC71UiLG
+#EXTINF:-1 tvg-id="2055027" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Spurs vs. Bournemouth all | 8K DE: SOCCER 25
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055027&extension=ts&play_token=NPItjiICm9
+#EXTINF:-1 tvg-id="1592448" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/viaplay-logo.png",26/12 10:00 PM | TOTTENHAM BOURNEMOUTH (NL) 8K NL: VIAPLAY 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1592448&extension=ts&play_token=TSSKjSL1AL
+#EXTINF:-1 tvg-id="2058539" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Spurs vs. Bournemouth all | 8K NL: SOCCER 9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2058539&extension=ts&play_token=x8XKeylU1H
+#EXTINF:-1 tvg-id="2025568" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/VIAPLAY.png",26/12 10:00 PM | Tottenham vs Bournemouth @ :Viaplay NL 03
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2025568&extension=ts&play_token=Yq0OfFw6wL
+#EXTINF:-1 tvg-id="1909971" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",26/12 10:00 PM | AU (STAN 05) Everton v Sunderland Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909971&extension=ts&play_token=usZ9XsQpss
+#EXTINF:-1 tvg-id="2145047" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",26/12 10:00 PM | Everton vs Sunderland || Dual Audio | 8K MENA: AR 8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145047&extension=ts&play_token=broRXtfcgJ
+#EXTINF:-1 tvg-id="2062316" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Everton vs. Sunderland all | 8K CA: SOCCER 15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062316&extension=ts&play_token=NGmb75n3yb
+#EXTINF:-1 tvg-id="2072531" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Everton vs. Sunderland all | 8K ES: SOCCER 22
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072531&extension=ts&play_token=1NuHLkMc6o
+#EXTINF:-1 tvg-id="2055026" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Everton vs. Sunderland all | 8K DE: SOCCER 26
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055026&extension=ts&play_token=BwmXjrelZ6
+#EXTINF:-1 tvg-id="1592450" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/viaplay-logo.png",26/12 10:00 PM | EVERTON SUNDERLAND (NL) 8K NL: VIAPLAY 6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1592450&extension=ts&play_token=cU1o1AMWcI
+#EXTINF:-1 tvg-id="2025565" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/VIAPLAY.png",26/12 10:00 PM | Everton vs Sunderland @ :Viaplay NL 06
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2025565&extension=ts&play_token=5m72LiUBlv
+#EXTINF:-1 tvg-id="1910875" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Peacock.png",26/12 10:00 PM | US (Peacock 002) Fulham v. Brighton ( :05)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1910875&extension=ts&play_token=PUKtwsaVXQ
+#EXTINF:-1 tvg-id="1909968" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",26/12 10:00 PM | AU (STAN 08) Fulham v Brighton & Hove Albion Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909968&extension=ts&play_token=iYtMUSZxnk
+#EXTINF:-1 tvg-id="2145048" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",26/12 10:00 PM | Fulham vs Brighton & Hove Albion || Dual Audio | 8K MENA: AR 7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145048&extension=ts&play_token=HLfpzANBDI
+#EXTINF:-1 tvg-id="2062112" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Fulham vs. Brighton all | 8K US: SOCCER 18
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062112&extension=ts&play_token=VCjZLFpWQD
+#EXTINF:-1 tvg-id="2072529" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Fulham vs. Brighton all | 8K ES: SOCCER 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072529&extension=ts&play_token=BuS6prR9pY
+#EXTINF:-1 tvg-id="2055025" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",26/12 10:00 PM | Fulham vs. Brighton all | 8K DE: SOCCER 27
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055025&extension=ts&play_token=ChQhYuVayV
+#EXTINF:-1 tvg-id="1600056" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/viaplay-logo.png",26/12 10:00 PM | FULHAM BRIGHTON (NL) 8K NL: VIAPLAY 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1600056&extension=ts&play_token=hIanSOdeQh
+#EXTINF:-1 tvg-id="2025566" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/VIAPLAY.png",26/12 10:00 PM | Fulham vs Brighton @ :Viaplay NL 05
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2025566&extension=ts&play_token=oQ2wcUKaaL
+#EXTINF:-1 tvg-id="1910872" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Peacock.png",27/12 12:30 AM | US (Peacock 005) Hull City v. Liverpool ( :00)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1910872&extension=ts&play_token=B4WxeehOgr
+#EXTINF:-1 tvg-id="1909965" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 12:30 AM | AU (STAN 11) Hull City v Liverpool Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909965&extension=ts&play_token=UnJMQt5M8G
+#EXTINF:-1 tvg-id="1909964" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 12:30 AM | AU (STAN 12) • Hull City v Liverpool Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909964&extension=ts&play_token=YP8irqAS5r
+#EXTINF:-1 tvg-id="1909922" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 12:30 AM | AU (STAN 54) Liverpool v Coventry City Matchweek 19 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909922&extension=ts&play_token=JdIRLRpxyH
+#EXTINF:-1 tvg-id="2145044" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",27/12 12:30 AM | Hull City vs Liverpool || Arabic Studio | 8K MENA: AR 11
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145044&extension=ts&play_token=WsUgS1GrSN
+#EXTINF:-1 tvg-id="2062109" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 12:30 AM | Hull vs. Liverpool all | 8K US: SOCCER 21
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062109&extension=ts&play_token=M65ioLpiTp
+#EXTINF:-1 tvg-id="2062313" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 12:30 AM | Hull vs. Liverpool all | 8K CA: SOCCER 18
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062313&extension=ts&play_token=LKVugDpvOz
+#EXTINF:-1 tvg-id="2072526" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 12:30 AM | Hull vs. Liverpool all | 8K ES: SOCCER 27
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072526&extension=ts&play_token=ahr4K6EvQR
+#EXTINF:-1 tvg-id="2055023" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 12:30 AM | Hull vs. Liverpool all | 8K DE: SOCCER 29
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055023&extension=ts&play_token=jsV3qeBuyX
+#EXTINF:-1 tvg-id="1592452" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/viaplay-logo.png",27/12 12:30 AM | HULL LIVERPOOL (NL) 8K NL: VIAPLAY 8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1592452&extension=ts&play_token=D8JcYa3Tel
+#EXTINF:-1 tvg-id="2058538" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 12:30 AM | Hull vs. Liverpool all | 8K NL: SOCCER 10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2058538&extension=ts&play_token=q31sTaMoXr
+#EXTINF:-1 tvg-id="2025563" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/VIAPLAY.png",27/12 12:30 AM | Hull vs Liverpool @ :Viaplay NL 08
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2025563&extension=ts&play_token=9BU2Essdx2
+#EXTINF:-1 tvg-id="1910872" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Peacock.png",27/12 12:30 AM | US (Peacock 005) Hull City v. Liverpool ( :00)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1910872&extension=ts&play_token=B4WxeehOgr
+#EXTINF:-1 tvg-id="1909965" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 12:30 AM | AU (STAN 11) Hull City v Liverpool Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909965&extension=ts&play_token=UnJMQt5M8G
+#EXTINF:-1 tvg-id="1909964" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 12:30 AM | AU (STAN 12) • Hull City v Liverpool Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909964&extension=ts&play_token=YP8irqAS5r
+#EXTINF:-1 tvg-id="1909922" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 12:30 AM | AU (STAN 54) Liverpool v Coventry City Matchweek 19 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909922&extension=ts&play_token=JdIRLRpxyH
+#EXTINF:-1 tvg-id="2145044" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",27/12 12:30 AM | Hull City vs Liverpool || Arabic Studio | 8K MENA: AR 11
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145044&extension=ts&play_token=WsUgS1GrSN
+#EXTINF:-1 tvg-id="2062109" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 12:30 AM | Hull vs. Liverpool all | 8K US: SOCCER 21
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062109&extension=ts&play_token=M65ioLpiTp
+#EXTINF:-1 tvg-id="2062313" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 12:30 AM | Hull vs. Liverpool all | 8K CA: SOCCER 18
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062313&extension=ts&play_token=LKVugDpvOz
+#EXTINF:-1 tvg-id="2072526" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 12:30 AM | Hull vs. Liverpool all | 8K ES: SOCCER 27
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072526&extension=ts&play_token=ahr4K6EvQR
+#EXTINF:-1 tvg-id="2055023" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 12:30 AM | Hull vs. Liverpool all | 8K DE: SOCCER 29
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055023&extension=ts&play_token=jsV3qeBuyX
+#EXTINF:-1 tvg-id="1592452" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/viaplay-logo.png",27/12 12:30 AM | HULL LIVERPOOL (NL) 8K NL: VIAPLAY 8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1592452&extension=ts&play_token=D8JcYa3Tel
+#EXTINF:-1 tvg-id="2058538" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 12:30 AM | Hull vs. Liverpool all | 8K NL: SOCCER 10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2058538&extension=ts&play_token=q31sTaMoXr
+#EXTINF:-1 tvg-id="2025563" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/VIAPLAY.png",27/12 12:30 AM | Hull vs Liverpool @ :Viaplay NL 08
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2025563&extension=ts&play_token=9BU2Essdx2
+#EXTINF:-1 tvg-id="725954" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/UKNEW/MANCHESTERUNITED.png",27/12 02:00 AM | MANCHESTER UNITED HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=725954&extension=ts&play_token=w1WJ6iptg7
+#EXTINF:-1 tvg-id="1429570" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.95/images/1429570.png",27/12 02:00 AM | FA Player 01 Chelsea vs Manchester United // //
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1429570&extension=ts&play_token=y6LAREbuwH
+#EXTINF:-1 tvg-id="794966" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_42e40c732af5e90e.png",27/12 02:00 AM | ┃ MANCHESTER UNITED F.C (MATCH TIME)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BBD17C80019873AA22C775A42EEE5817
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=794966&extension=ts&play_token=ZKN3iUvBpf
+#EXTINF:-1 tvg-id="794966" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_42e40c732af5e90e.png",27/12 02:00 AM | ┃ MANCHESTER UNITED F.C (MATCH TIME)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 7302E629875AFAD7808FC3E91C4E82A7
-http://localhost/ch/1314038_
-#EXTINF:-1 tvg-id="1314025" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_00b66f752b78ccfd.png",21/12 03:00 AM | ┃ LA LIGA ATLETICO MADRID FHD
+#EXTVLCOPT:http-header=Authorization: Bearer 7AE0BB8B9517F81D1AD4B025AC1C10D0
+http://localhost/ch/794966_
+#EXTINF:-1 tvg-id="1910870" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Peacock.png",27/12 02:00 AM | US (Peacock 007) Newcastle v. Man City ( :00)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1910870&extension=ts&play_token=yijypWe9OC
+#EXTINF:-1 tvg-id="1910851" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Peacock.png",27/12 02:00 AM | US (Peacock 026) Hull City v. Leeds United ( :05)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1910851&extension=ts&play_token=t5uu52lj0W
+#EXTINF:-1 tvg-id="1909962" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 02:00 AM | AU (STAN 14) Newcastle United v Manchester City Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909962&extension=ts&play_token=NdipsKS8eU
+#EXTINF:-1 tvg-id="1909953" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 02:00 AM | AU (STAN 23) Manchester United v Nottingham Forest Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909953&extension=ts&play_token=QL9P1iQjuQ
+#EXTINF:-1 tvg-id="1909952" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 02:00 AM | AU (STAN 24) • Manchester United v Nottingham Forest Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909952&extension=ts&play_token=aLf9wIj6ff
+#EXTINF:-1 tvg-id="1909939" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 02:00 AM | AU (STAN 37) Hull City v Leeds United Matchweek 18 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909939&extension=ts&play_token=YeEriCXBWB
+#EXTINF:-1 tvg-id="1909933" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 02:00 AM | AU (STAN 43) Manchester United v Sunderland Matchweek 18 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909933&extension=ts&play_token=bMQPNSkfwe
+#EXTINF:-1 tvg-id="1909924" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 02:00 AM | AU (STAN 52) Brighton & Hove Albion v Manchester United Matchweek 19 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909924&extension=ts&play_token=7YyKm8oSaG
+#EXTINF:-1 tvg-id="1909923" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 02:00 AM | AU (STAN 53) • Brighton & Hove Albion v Manchester United Matchweek 19 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909923&extension=ts&play_token=1KCwBr4jhW
+#EXTINF:-1 tvg-id="1909908" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 02:00 AM | AU (STAN 68) • Manchester United v Newcastle United Matchweek 20 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909908&extension=ts&play_token=CQlqfYL5cd
+#EXTINF:-1 tvg-id="1909907" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 02:00 AM | AU (STAN 69) London City Lionesses v West Ham United WSL 2026/27 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909907&extension=ts&play_token=jg9yNqxH7L
+#EXTINF:-1 tvg-id="1909906" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 02:00 AM | AU (STAN 70) Crystal Palace v Manchester United WSL 2026/27 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909906&extension=ts&play_token=CR8yN9OtB4
+#EXTINF:-1 tvg-id="1802353" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_22768e98b4115bfd.png",27/12 02:00 AM | PSF15 Manchester United vs Milan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BBD17C80019873AA22C775A42EEE5817
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1802353&extension=ts&play_token=IuDB08wS77
+#EXTINF:-1 tvg-id="1313094" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",27/12 02:00 AM | Live Football 09 Manchester United vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BBD17C80019873AA22C775A42EEE5817
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1313094&extension=ts&play_token=pBpg0fHct6
+#EXTINF:-1 tvg-id="1802353" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_22768e98b4115bfd.png",27/12 02:00 AM | PSF15 Manchester United vs Milan
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 7302E629875AFAD7808FC3E91C4E82A7
-http://localhost/ch/1314025_
-#EXTINF:-1 tvg-id="1314043" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7470d394f48350df.png",21/12 03:00 AM | ┃ LA LIGA VILLAREAL FHD
+#EXTVLCOPT:http-header=Authorization: Bearer 7AE0BB8B9517F81D1AD4B025AC1C10D0
+http://localhost/ch/1802353_
+#EXTINF:-1 tvg-id="1313094" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",27/12 02:00 AM | Live Football 09 Manchester United vs Crystal Palace
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 7302E629875AFAD7808FC3E91C4E82A7
-http://localhost/ch/1314043_
-#EXTINF:-1 tvg-id="1314037" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dc1ff880a51bcc0d.png",21/12 03:00 AM | ┃ LA LIGA REAL BETIS FHD
+#EXTVLCOPT:http-header=Authorization: Bearer 7AE0BB8B9517F81D1AD4B025AC1C10D0
+http://localhost/ch/1313094_
+#EXTINF:-1 tvg-id="2145043" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",27/12 02:00 AM | Newcastle United vs Manchester City || Arabic Studio | 8K MENA: AR 12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145043&extension=ts&play_token=QsZjsMH50d
+#EXTINF:-1 tvg-id="2062114" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 02:00 AM | West Ham United vs. Norwich City all | 8K US: SOCCER 16
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062114&extension=ts&play_token=QKL8zAAO8Y
+#EXTINF:-1 tvg-id="2062106" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 02:00 AM | Newcastle vs. Manchester City all | 8K US: SOCCER 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062106&extension=ts&play_token=Xcq7MNXhkt
+#EXTINF:-1 tvg-id="2062311" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 02:00 AM | Newcastle vs. Manchester City all | 8K CA: SOCCER 20
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062311&extension=ts&play_token=M1gYDwlHgP
+#EXTINF:-1 tvg-id="2072524" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 02:00 AM | Newcastle vs. Manchester City all | 8K ES: SOCCER 29
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072524&extension=ts&play_token=GyhW6nyMNy
+#EXTINF:-1 tvg-id="2055021" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 02:00 AM | Newcastle vs. Manchester City all | 8K DE: SOCCER 31
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055021&extension=ts&play_token=k02eFgcqZO
+#EXTINF:-1 tvg-id="1592453" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/viaplay-logo.png",27/12 02:00 AM | NEWCASTLE MAN CITY (NL) 8K NL: VIAPLAY 9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1592453&extension=ts&play_token=g86x0dn0ei
+#EXTINF:-1 tvg-id="2058536" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 02:00 AM | Newcastle vs. Manchester City all | 8K NL: SOCCER 12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2058536&extension=ts&play_token=VnPbiY90bF
+#EXTINF:-1 tvg-id="2025562" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/VIAPLAY.png",27/12 02:00 AM | Newcastle vs Man City @ :Viaplay NL 09
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2025562&extension=ts&play_token=EYtbo5R7pN
+#EXTINF:-1 tvg-id="2114317" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PSF.png",27/12 02:00 AM | PSF15 Manchester United vs Milan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2114317&extension=ts&play_token=93yQpV0pVM
+#EXTINF:-1 tvg-id="725954" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/UKNEW/MANCHESTERUNITED.png",27/12 03:00 AM | MANCHESTER UNITED HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=725954&extension=ts&play_token=w1WJ6iptg7
+#EXTINF:-1 tvg-id="1429570" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.95/images/1429570.png",27/12 03:00 AM | FA Player 01 Chelsea vs Manchester United // //
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1429570&extension=ts&play_token=y6LAREbuwH
+#EXTINF:-1 tvg-id="794966" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_42e40c732af5e90e.png",27/12 03:00 AM | ┃ MANCHESTER UNITED F.C (MATCH TIME)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BBD17C80019873AA22C775A42EEE5817
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=794966&extension=ts&play_token=ZKN3iUvBpf
+#EXTINF:-1 tvg-id="794966" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_42e40c732af5e90e.png",27/12 03:00 AM | ┃ MANCHESTER UNITED F.C (MATCH TIME)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 7302E629875AFAD7808FC3E91C4E82A7
-http://localhost/ch/1314037_
-#EXTINF:-1 tvg-id="1314040" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56db35391f38b910.png",21/12 03:00 AM | ┃ LA LIGA REAL OVIEDO FHD
+#EXTVLCOPT:http-header=Authorization: Bearer 7AE0BB8B9517F81D1AD4B025AC1C10D0
+http://localhost/ch/794966_
+#EXTINF:-1 tvg-id="1910870" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Peacock.png",27/12 03:00 AM | US (Peacock 007) Newcastle v. Man City ( :00)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1910870&extension=ts&play_token=yijypWe9OC
+#EXTINF:-1 tvg-id="1910851" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Peacock.png",27/12 03:00 AM | US (Peacock 026) Hull City v. Leeds United ( :05)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1910851&extension=ts&play_token=t5uu52lj0W
+#EXTINF:-1 tvg-id="1909962" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 03:00 AM | AU (STAN 14) Newcastle United v Manchester City Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909962&extension=ts&play_token=NdipsKS8eU
+#EXTINF:-1 tvg-id="1909953" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 03:00 AM | AU (STAN 23) Manchester United v Nottingham Forest Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909953&extension=ts&play_token=QL9P1iQjuQ
+#EXTINF:-1 tvg-id="1909952" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 03:00 AM | AU (STAN 24) • Manchester United v Nottingham Forest Matchweek 17 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909952&extension=ts&play_token=aLf9wIj6ff
+#EXTINF:-1 tvg-id="1909939" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 03:00 AM | AU (STAN 37) Hull City v Leeds United Matchweek 18 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909939&extension=ts&play_token=YeEriCXBWB
+#EXTINF:-1 tvg-id="1909933" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 03:00 AM | AU (STAN 43) Manchester United v Sunderland Matchweek 18 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909933&extension=ts&play_token=bMQPNSkfwe
+#EXTINF:-1 tvg-id="1909924" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 03:00 AM | AU (STAN 52) Brighton & Hove Albion v Manchester United Matchweek 19 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909924&extension=ts&play_token=7YyKm8oSaG
+#EXTINF:-1 tvg-id="1909923" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 03:00 AM | AU (STAN 53) • Brighton & Hove Albion v Manchester United Matchweek 19 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909923&extension=ts&play_token=1KCwBr4jhW
+#EXTINF:-1 tvg-id="1909908" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 03:00 AM | AU (STAN 68) • Manchester United v Newcastle United Matchweek 20 2026/2027 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909908&extension=ts&play_token=CQlqfYL5cd
+#EXTINF:-1 tvg-id="1909907" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 03:00 AM | AU (STAN 69) London City Lionesses v West Ham United WSL 2026/27 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909907&extension=ts&play_token=jg9yNqxH7L
+#EXTINF:-1 tvg-id="1909906" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/staun.png",27/12 03:00 AM | AU (STAN 70) Crystal Palace v Manchester United WSL 2026/27 ( :50)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1909906&extension=ts&play_token=CR8yN9OtB4
+#EXTINF:-1 tvg-id="1802353" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_22768e98b4115bfd.png",27/12 03:00 AM | PSF15 Manchester United vs Milan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BBD17C80019873AA22C775A42EEE5817
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1802353&extension=ts&play_token=IuDB08wS77
+#EXTINF:-1 tvg-id="1313094" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",27/12 03:00 AM | Live Football 09 Manchester United vs Crystal Palace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BBD17C80019873AA22C775A42EEE5817
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1313094&extension=ts&play_token=pBpg0fHct6
+#EXTINF:-1 tvg-id="1802353" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_22768e98b4115bfd.png",27/12 03:00 AM | PSF15 Manchester United vs Milan
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 7302E629875AFAD7808FC3E91C4E82A7
-http://localhost/ch/1314040_
-#EXTINF:-1 tvg-id="1314039" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e13a24f43e7481.png",21/12 03:00 AM | ┃ LA LIGA REAL SOCIEDAD FHD
+#EXTVLCOPT:http-header=Authorization: Bearer 7AE0BB8B9517F81D1AD4B025AC1C10D0
+http://localhost/ch/1802353_
+#EXTINF:-1 tvg-id="1313094" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",27/12 03:00 AM | Live Football 09 Manchester United vs Crystal Palace
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 7302E629875AFAD7808FC3E91C4E82A7
-http://localhost/ch/1314039_
-#EXTINF:-1 tvg-id="1987629" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png",21/12 03:00 AM | D+ FR 01| Spanish Celta Vigo Atlético de Madrid ( :00)
+#EXTVLCOPT:http-header=Authorization: Bearer 7AE0BB8B9517F81D1AD4B025AC1C10D0
+http://localhost/ch/1313094_
+#EXTINF:-1 tvg-id="2145043" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15451.jpg?ver=16178",27/12 03:00 AM | Newcastle United vs Manchester City || Arabic Studio | 8K MENA: AR 12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 7302E629875AFAD7808FC3E91C4E82A7
-http://localhost/ch/1987629_
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2145043&extension=ts&play_token=QsZjsMH50d
+#EXTINF:-1 tvg-id="2062114" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 03:00 AM | West Ham United vs. Norwich City all | 8K US: SOCCER 16
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062114&extension=ts&play_token=QKL8zAAO8Y
+#EXTINF:-1 tvg-id="2062106" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 03:00 AM | Newcastle vs. Manchester City all | 8K US: SOCCER 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062106&extension=ts&play_token=Xcq7MNXhkt
+#EXTINF:-1 tvg-id="2062311" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 03:00 AM | Newcastle vs. Manchester City all | 8K CA: SOCCER 20
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2062311&extension=ts&play_token=M1gYDwlHgP
+#EXTINF:-1 tvg-id="2072524" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 03:00 AM | Newcastle vs. Manchester City all | 8K ES: SOCCER 29
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2072524&extension=ts&play_token=GyhW6nyMNy
+#EXTINF:-1 tvg-id="2055021" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 03:00 AM | Newcastle vs. Manchester City all | 8K DE: SOCCER 31
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2055021&extension=ts&play_token=k02eFgcqZO
+#EXTINF:-1 tvg-id="1592453" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/viaplay-logo.png",27/12 03:00 AM | NEWCASTLE MAN CITY (NL) 8K NL: VIAPLAY 9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=1592453&extension=ts&play_token=g86x0dn0ei
+#EXTINF:-1 tvg-id="2058536" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",27/12 03:00 AM | Newcastle vs. Manchester City all | 8K NL: SOCCER 12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2058536&extension=ts&play_token=VnPbiY90bF
+#EXTINF:-1 tvg-id="2025562" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/VIAPLAY.png",27/12 03:00 AM | Newcastle vs Man City @ :Viaplay NL 09
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2025562&extension=ts&play_token=EYtbo5R7pN
+#EXTINF:-1 tvg-id="2114317" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PSF.png",27/12 03:00 AM | PSF15 Manchester United vs Milan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:BC:94:42; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 24D9B89FC95FDC6CA36445B7478A880E
+http://atk97.online:80/play/live.php?mac=00:1A:79:BC:94:42&stream=2114317&extension=ts&play_token=93yQpV0pVM
